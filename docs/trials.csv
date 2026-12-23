@@ -1,0 +1,1 @@
+recording,source_type,sample_rate_hz,channel_ids,spacing_mm,speaker_x_mm,speaker_y_mm,speaker_z_mm,ambient_notes,fan_state,pair_i,pair_j,expected_lag_samples,observed_lag_samples,quality_notes
